@@ -1,7 +1,7 @@
 #! /bin/bash
 
 # Assign source and destination files
-source_file="my-vimrc"
+source_file="vimrc"
 destination_file=".vimrc"
 
 # Overwrite source file onto destination files
