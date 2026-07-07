@@ -1,15 +1,7 @@
+pyenv
+nvm
 ca-certificates
-cmake
-curl
 ffmpeg
 go
 jpeg
-mysql
-neovim
-node
-openjdk
-php
-python
-samba
-sqlite
 tldr
