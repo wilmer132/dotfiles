@@ -1,3 +1,4 @@
+vim
 pyenv
 nvm
 ca-certificates
@@ -5,3 +6,4 @@ ffmpeg
 go
 jpeg
 tldr
+neovim

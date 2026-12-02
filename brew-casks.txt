@@ -1,2 +1,5 @@
 iterm2
 firefox
+bitwarden
+discord
+monitorcontrol
