@@ -3,3 +3,4 @@ firefox
 bitwarden
 discord
 monitorcontrol
+vscodium

@@ -1,3 +1,6 @@
+" Set compatibility to Vim only.
+set nocompatible
+
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 " => Plugin SetUp
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
@@ -133,21 +136,21 @@ set noswapfile
 " Use spaces instead of tabs
 set expandtab
 
-" Be smart when using tabs ;)
+" Configure indentation to use 2 spaces
+set tabstop=2
+set softtabstop=2
+set shiftwidth=2
+
+" Use siftwidth when indenting at beginning of a line
 set smarttab
 
-" 1 tab == 2 spaces
-set shiftwidth=2
-set tabstop=2
+" Indentation behavior
+set autoindent
+set smartindent
 
-" Linebreak on 500 characters
-set lbr
-set tw=500
-
-set ai "Auto indent
-set si "Smart indent
-set wrap "Wrap lines
-
+" Line wrapping
+set linebreak
+set textwidth=500
 
 
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
@@ -191,8 +194,6 @@ set statusline=\ %{HasPaste()}%F%m%r%h\ %w\ \ CWD:\ %r%{getcwd()}%h\ \ \ Line:\ 
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 " => Misc
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-" Set compatibility to Vim only.
-set nocompatible
 
 " Quickly open a buffer for scribble
 map <leader>q :e ~/buffer<cr>
@@ -210,3 +211,8 @@ function! HasPaste()
     return ''
 endfunction
 
+augroup IndentationSettings
+  autocmd!
+  autocmd FileType * setlocal expandtab tabstop=2 softtabstop=2 shiftwidth=2
+  autocmd FileType make setlocal noexpandtab softtabstop=0
+augroup END
